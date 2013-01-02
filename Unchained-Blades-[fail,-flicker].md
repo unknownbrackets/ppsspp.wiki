@@ -1,6 +1,6 @@
 Status as of: 2012-01-01
 
-Calls sceKernelWakeupThread(0), which probably should have a value, or else wakes all threads or something.
+Calls sceKernelWakeupThread(0), which probably should have a value, or else wakes all threads or something.  Manually waking main_thread 0x14 makes it run.
 
 WARNING : exception-causing add at 08930be4
 
