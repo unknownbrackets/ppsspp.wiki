@@ -34,3 +34,4 @@ Core/HLE/sceMpeg.cpp:1231:49: warning: more '%'
       conversions than data arguments [-Wformat]
         DEBUG_LOG(HLE, "SceMp3ResetPlayPosition(%08x, %i)", mp3);
 ```
+ * Mac -> .app?
