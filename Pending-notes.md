@@ -15,3 +15,4 @@
 * examine just stdout from games / printfs
 * open(umd0:) failing?
 * start module (lenneth, lumines, mgspo)
+* figure out sb?  f4945dd
