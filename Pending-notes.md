@@ -19,6 +19,7 @@
 
 Performance:
 
+```
  2.84% InterpretList (fastpath valid?  non-virt pre?  ptr walk?  pass in cmd to children?)
  2.13% ExecuteOp (compute on base change?, WORLDMATRIXDATA/PROJMATRIXDATA/BONEMATRIXDATA at all?)
  1.66% __KernelNextThread (cache prio in readyqueue?)
@@ -48,6 +49,7 @@ Performance:
  0.15% Int_ShiftType
  0.10% *LwMutex (copying struct)
  0.10% Write_U32 (uncached writes?)
+```
 
 TODO:
    how often is a dlist reused?
