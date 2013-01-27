@@ -15,3 +15,40 @@
 * examine just stdout from games / printfs
 * open(umd0:) failing?
 * start module (lenneth, lumines, mgspo)
+
+
+Performance:
+
+ 2.84% InterpretList (fastpath valid?  non-virt pre?  ptr walk?  pass in cmd to children?)
+ 2.13% ExecuteOp (compute on base change?, WORLDMATRIXDATA/PROJMATRIXDATA/BONEMATRIXDATA at all?)
+ 1.66% __KernelNextThread (cache prio in readyqueue?)
+ 1.61% __KernelCheckCallbacks
+ 1.50% CallSyscall / time_update
+ 1.44% Int_Vmmul
+ 1.22% Int_MulDivType (mflo, mult, mfhi, div, divu, multu)
+ 1.20% SasInstance::Mix
+ 0.85% updateSyscallstats
+ 0.75% PreExecuteOp
+ 0.69% Int_ITypeMem (lwr)
+ 0.62% Int_Vtfm
+ 0.60% PSPSetTexture
+ 0.58% __AudioUpdate
+ 0.57% DecimateTrackedVertexArrays
+ 0.54% Int_Special3 (ins)
+ 0.49% Int_FPUComp
+ 0.32% Int_VV2Op
+ 0.32% getExpCurveAt
+ 0.30% __KernelSave/LoadContext (VFPU optimization)
+ 0.27% Int_FPU2op (cvt.s.w, sqrt)
+ 0.26% Int_RType2
+ 0.21% Int_VVectorInit
+ 0.19% Int_RType3
+ 0.19% WriteToHardware (uncached writes?)
+ 0.16% Int_VMatrixInit
+ 0.15% Int_ShiftType
+ 0.10% *LwMutex (copying struct)
+ 0.10% Write_U32 (uncached writes?)
+
+TODO:
+   how often is a dlist reused?
+   how often does the pc not increase by 4?
