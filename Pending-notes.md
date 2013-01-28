@@ -23,7 +23,7 @@ Performance:
  2.84% InterpretList (fastpath valid?  non-virt pre?  ptr walk?  pass in cmd to children?)
  2.13% ExecuteOp (compute on base change?, WORLDMATRIXDATA/PROJMATRIXDATA/BONEMATRIXDATA at all?)
  1.66% __KernelNextThread (cache prio in readyqueue?)
- 1.61% __KernelCheckCallbacks
+--- 1.61% __KernelCheckCallbacks ---
  1.50% CallSyscall / time_update
  1.44% Int_Vmmul
  1.22% Int_MulDivType (mflo, mult, mfhi, div, divu, multu)
