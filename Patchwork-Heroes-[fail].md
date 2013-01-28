@@ -6,4 +6,4 @@ Eventually, they stop, and main_thread goes off to do useful things like startin
 
 main_thread seems to use alarms as a substitute for sema timeouts.  Thread uses short timeouts followed by long ones.  Not clear why.
 
-Manually waking Thread gets everything going.  Then it dies on mpeg, needs `scePsmfPlayerGetAudioOutSize()`.
+Manually waking Thread gets everything going.
