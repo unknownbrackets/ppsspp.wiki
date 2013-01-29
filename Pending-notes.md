@@ -15,6 +15,7 @@
 * examine just stdout from games / printfs
 * open(umd0:) failing?
 * start module (lenneth, lumines, mgspo)
+* pngs loading multiple times (kernel ram...)
 
 
 Performance:
