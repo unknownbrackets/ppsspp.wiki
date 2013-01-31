@@ -47,6 +47,12 @@ Performance:
  0.10% *LwMutex (copying struct)
  0.10% Write_U32 (uncached writes?)
  0.09% Int_MulDivType (div, divu)
+
+Other:
+ 4.12% Int_VecDo3 (VFPU0)
+ 2.68% Int_Vminmax
+ 2.14% Int_VV2Op (vmov, vneg, vrsq, vsat0)
+ 0.68% Int_VVectorInit
 ```
 
 TODO:
