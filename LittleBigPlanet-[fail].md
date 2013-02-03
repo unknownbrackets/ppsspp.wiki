@@ -18,4 +18,6 @@ More likely caused by audio.
 <@artart78> because it loops on this value staying the same, with the first bit set
 <@artart78> yes, snd_tick_timer_thread is not correctly updated
 <@artart78> the lower bits of this value seem to be some counter
+
+<@artart78> 0x85000000 + x is set by user_main, then 0x05000000 + x is set by snd_tick_timer_thread, then 0x85000000 + x + 1 is set by user_main and it stops because this value stays the same
 ```
