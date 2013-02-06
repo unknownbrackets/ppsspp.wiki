@@ -36,7 +36,6 @@ Performance:
  0.32% Int_VV2Op
  0.32% getExpCurveAt
  0.30% __KernelSave/LoadContext (VFPU optimization)
- 0.27% Int_FPU2op (cvt.s.w, sqrt)
  0.26% Int_RType2
  0.21% Int_VVectorInit
  0.19% Int_RType3 (min, max, movn)
