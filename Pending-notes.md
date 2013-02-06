@@ -1,8 +1,9 @@
 * Check x1,y1: https://github.com/hrydgard/ppsspp/issues/260
-* +Walk pointers in texcache code?
+* texcache -> only actual texture w/h bits, use backoff like vai.
 * Mac -> .app?
 * conditional breakpoints with console ui?
-* threadqueue / funcs
+* thread funcs
+* test thread queue
 * avoid copying regs (at least on idle0/idle1 switching)?
 * callbacks
 * slow tests
@@ -13,7 +14,7 @@
 * c7a9c408270cc188be90b3afb5efc2b7cbcf00ce
 * examine just stdout from games / printfs
 * open(umd0:) failing?
-* start module (lenneth, lumines, mgspo)
+* jit -> hard stop if trying to branch to invalid memory address in safemem mode.
 
 
 Performance:
@@ -25,9 +26,7 @@ Performance:
  1.50% CallSyscall / time_update
  1.44% Int_Vmmul
  1.20% SasInstance::Mix
- 0.85% updateSyscallstats
  0.75% PreExecuteOp
- 0.69% Int_ITypeMem (lwr)
  0.62% Int_Vtfm
  0.60% PSPSetTexture (clutaddr a bit)
  0.58% __AudioUpdate
@@ -41,11 +40,11 @@ Performance:
  0.26% Int_RType2
  0.21% Int_VVectorInit
  0.19% Int_RType3 (min, max, movn)
- 0.19% WriteToHardware (uncached writes?)
+ 0.19% WriteToHardware (uncached writes?  still happening?)
  0.16% Int_VMatrixInit
  0.15% Int_ShiftType (sllv, srav, srlv)
  0.10% *LwMutex (copying struct)
- 0.10% Write_U32 (uncached writes?)
+ 0.10% Write_U32 (uncached writes?  still happening?)
  0.09% Int_MulDivType (div, divu)
 
 Other:
