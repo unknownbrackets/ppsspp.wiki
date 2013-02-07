@@ -16,6 +16,7 @@
 * open(umd0:) failing?
 * jit -> hard stop if trying to branch to invalid memory address in safemem mode.
 * TransformDrawEngine::~TransformDrawEngine() -> ClearTrackedVertexArrays()
+* GLES_GPU::DoState(PointerWrap &p) should also ClearTrackedVertexArrays()
 * Decimate the vertex cache as well?
 
 
