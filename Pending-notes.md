@@ -1,5 +1,4 @@
 * Check x1,y1: https://github.com/hrydgard/ppsspp/issues/260
-* texcache -> only actual texture w/h bits, use backoff like vai.
 * Mac -> .app?
 * conditional breakpoints with console ui?
 * thread funcs
@@ -14,7 +13,6 @@
 * examine just stdout from games / printfs
 * open(umd0:) failing?
 * GLES_GPU::DoState(PointerWrap &p) should also ClearTrackedVertexArrays()
-* Decimate the vertex cache as well?
 
 
 Performance:
@@ -42,7 +40,6 @@ Performance:
  0.15% Int_ShiftType (sllv, srav, srlv)
  0.10% *LwMutex (copying struct)
  0.10% Write_U32 (uncached writes?  still happening?)
- 0.09% Int_MulDivType (div, divu)
 
 Other:
  4.12% Int_VecDo3 (VFPU0)
