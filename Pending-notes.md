@@ -3,19 +3,16 @@
 * Mac -> .app?
 * conditional breakpoints with console ui?
 * thread funcs
-* test thread queue
 * avoid copying regs (at least on idle0/idle1 switching)?
 * callbacks
-* slow tests
+* slow tests (pmf)
 * fix cancel wait / thread end waitingThreads?
 * check stack space for interrupts
-* vpl tests
+* vpl cleanup
 * make rtc / realtime stuff deterministic
 * c7a9c408270cc188be90b3afb5efc2b7cbcf00ce
 * examine just stdout from games / printfs
 * open(umd0:) failing?
-* jit -> hard stop if trying to branch to invalid memory address in safemem mode.
-* TransformDrawEngine::~TransformDrawEngine() -> ClearTrackedVertexArrays()
 * GLES_GPU::DoState(PointerWrap &p) should also ClearTrackedVertexArrays()
 * Decimate the vertex cache as well?
 
@@ -25,8 +22,6 @@ Performance:
 ```
  2.84% InterpretList (fastpath finished -> opsLeft > 0?  non-virt pre?  ptr walk?  pass in cmd to children?)
  2.13% ExecuteOp (compute on base change?, WORLDMATRIXDATA/PROJMATRIXDATA/BONEMATRIXDATA at all?)
- 1.66% __KernelNextThread (cache prio in readyqueue?)
- 1.50% CallSyscall / time_update
  1.44% Int_Vmmul
  1.20% SasInstance::Mix
  0.75% PreExecuteOp
