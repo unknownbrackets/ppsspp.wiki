@@ -13,7 +13,8 @@
 * examine just stdout from games / printfs
 * open(umd0:) failing?
 * GLES_GPU::DoState(PointerWrap &p) should also ClearTrackedVertexArrays()
-
+* Backpeddle a bit if games can handle it: https://github.com/hrydgard/ppsspp/commit/634b9112e47015171f6f22d48dfe61f1e9f8d8dd#commitcomment-2600209
+* Deleting textures breaking things, or else somehow broke? https://github.com/hrydgard/ppsspp/compare/634b911...d56f305
 
 Performance:
 
