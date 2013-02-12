@@ -16,6 +16,7 @@
 * Try to reduce flicker of bad textures better.
 * Maybe use invalidations for vai as well?
 * Deleting textures breaking things, or else somehow broke? https://github.com/hrydgard/ppsspp/compare/634b911...d56f305
+* Look for the missing flush commands?
 
 Performance:
 
