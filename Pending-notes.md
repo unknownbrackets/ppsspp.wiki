@@ -17,6 +17,7 @@
 * Maybe use invalidations for vai as well?
 * Deleting textures breaking things, or else somehow broke? https://github.com/hrydgard/ppsspp/compare/634b911...d56f305
 * Look for the missing flush commands?
+* colorref: https://github.com/hrydgard/ppsspp/pull/678#issuecomment-13465095
 
 Performance:
 
