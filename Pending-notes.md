@@ -12,8 +12,9 @@
 * c7a9c408270cc188be90b3afb5efc2b7cbcf00ce
 * examine just stdout from games / printfs
 * open(umd0:) failing?
-* GLES_GPU::DoState(PointerWrap &p) should also ClearTrackedVertexArrays()
-* Backpeddle a bit if games can handle it: http://forums.ppsspp.org/showthread.php?tid=790&pid=4199#pid4199
+* Try to improve vai cache perf more.
+* Try to reduce flicker of bad textures better.
+* Maybe use invalidations for vai as well?
 * Deleting textures breaking things, or else somehow broke? https://github.com/hrydgard/ppsspp/compare/634b911...d56f305
 
 Performance:
