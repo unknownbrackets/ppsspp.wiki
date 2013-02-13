@@ -32,7 +32,6 @@ Performance:
  0.58% __AudioUpdate
  0.57% DecimateTrackedVertexArrays
  0.54% Int_Special3 (ins)
- 0.49% Int_FPUComp
  0.32% Int_VV2Op
  0.32% getExpCurveAt
  0.30% __KernelSave/LoadContext (VFPU optimization)
