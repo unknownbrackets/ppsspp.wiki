@@ -21,3 +21,5 @@
 * Test each of the vcmp cases.
 * How often is a dlist reused?  without change?
 * How often does the pc not increase by 4?
+* Optimize Comp_Vmmov with SIMD using [this method] (http://www.masmforum.com/board/index.php?topic=16095.msg135046#msg135046).
+* Figure out which flush is missing: https://github.com/hrydgard/ppsspp/commit/f0c632131e60f9909ae9997be745eac8b337c0bf#commitcomment-2605167
