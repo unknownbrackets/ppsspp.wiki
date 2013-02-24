@@ -16,7 +16,6 @@
 * Try to reduce flicker of bad textures better.
 * Maybe use invalidations for vai as well?
 * Deleting textures breaking things, or else somehow broke? https://github.com/hrydgard/ppsspp/compare/634b911...d56f305
-* colorref: https://github.com/hrydgard/ppsspp/pull/678#issuecomment-13465095
 * Test each of the vcmp cases.
 * How often is a dlist reused?  without change?
 * How often does the pc not increase by 4?
