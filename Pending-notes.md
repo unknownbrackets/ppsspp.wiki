@@ -18,6 +18,8 @@
 * Deleting textures breaking things, or else somehow broke? https://github.com/hrydgard/ppsspp/compare/634b911...d56f305
 * Test each of the vcmp cases.
 * How often is a dlist reused?  without change?
-* How often does the pc not increase by 4?
+* How often does the dlist pc not increase by 4?
 * Optimize Comp_Vmmov with SIMD using [this method] (http://www.masmforum.com/board/index.php?topic=16095.msg135046#msg135046).
 * Remove ifdef? https://github.com/hrydgard/ppsspp/commit/0f2f59a3f630ec4cb3ebe58517d3c763d0534245#commitcomment-2681941
+* Add [more reporting] (https://github.com/hrydgard/ppsspp/pull/859#issuecomment-14369835), make a server.
+* Only broken in jit? http://forums.ppsspp.org/showthread.php?tid=1349&pid=6596#pid6596
