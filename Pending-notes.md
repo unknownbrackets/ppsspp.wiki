@@ -3,7 +3,7 @@
 * conditional breakpoints with console ui?
 * thread funcs
 * avoid copying regs (at least on idle0/idle1 switching)?
-* callbacks
+* callbacks https://github.com/hrydgard/ppsspp/issues/1082
 * slow tests (pmf)
 * fix cancel wait / thread end waitingThreads?
 * check stack space for interrupts
@@ -21,4 +21,5 @@
 * How often does the dlist pc not increase by 4?
 * Optimize Comp_Vmmov with SIMD using [this method] (http://www.masmforum.com/board/index.php?topic=16095.msg135046#msg135046).
 * Remove ifdef? https://github.com/hrydgard/ppsspp/commit/0f2f59a3f630ec4cb3ebe58517d3c763d0534245#commitcomment-2681941
-* Add [more reporting] (https://github.com/hrydgard/ppsspp/pull/859#issuecomment-14369835), make a server.
+* version check (https://github.com/hrydgard/ppsspp/issues/1017#issuecomment-15366950)
+* more dispatch checks https://github.com/hrydgard/ppsspp/issues/339#issuecomment-15327998
