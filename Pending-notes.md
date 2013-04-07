@@ -15,7 +15,6 @@
 * Try to improve vai cache perf more.
 * Try to reduce flicker of bad textures better.
 * Maybe use invalidations for vai as well?
-* Deleting textures breaking things, or else somehow broke? https://github.com/hrydgard/ppsspp/compare/634b911...d56f305
 * Test each of the vcmp cases.
 * How often does the dlist pc not increase by 4?
 * Optimize Comp_Vmmov with SIMD using [this method] (http://www.masmforum.com/board/index.php?topic=16095.msg135046#msg135046).
