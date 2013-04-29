@@ -19,3 +19,4 @@
 * Optimize Comp_Vmmov with SIMD using [this method] (http://www.masmforum.com/board/index.php?topic=16095.msg135046#msg135046).
 * version check (https://github.com/hrydgard/ppsspp/issues/1017#issuecomment-15366950)
 * more dispatch checks [initial] (https://github.com/hrydgard/ppsspp/issues/339#issuecomment-15327998) [potential game fix] (https://github.com/hrydgard/ppsspp/issues/1164#issuecomment-15939836)
+* [strange Chinese font texture invalidation?] (https://github.com/hrydgard/ppsspp/commit/0cd65102afe4a000f99388261f16c325ecfebeac#commitcomment-3105096)
