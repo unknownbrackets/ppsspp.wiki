@@ -20,3 +20,4 @@
 * version check (https://github.com/hrydgard/ppsspp/issues/1017#issuecomment-15366950)
 * more dispatch checks [initial] (https://github.com/hrydgard/ppsspp/issues/339#issuecomment-15327998) [potential game fix] (https://github.com/hrydgard/ppsspp/issues/1164#issuecomment-15939836)
 * [strange Chinese font texture invalidation?] (https://github.com/hrydgard/ppsspp/commit/0cd65102afe4a000f99388261f16c325ecfebeac#commitcomment-3105096)
+* Test [more of sceDisplay, etc.] (https://github.com/hrydgard/ppsspp/issues/1575#issuecomment-17145264)
