@@ -8,7 +8,6 @@
 * fix cancel wait / thread end waitingThreads?
 * check stack space for interrupts
 * vpl cleanup
-* make rtc / realtime stuff deterministic
 * c7a9c408270cc188be90b3afb5efc2b7cbcf00ce
 * examine just stdout from games / printfs
 * open(umd0:) failing?
