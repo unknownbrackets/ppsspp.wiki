@@ -17,3 +17,4 @@
 * Optimize Comp_Vmmov with SIMD using [this method] (http://www.masmforum.com/board/index.php?topic=16095.msg135046#msg135046).
 * more dispatch checks [initial] (https://github.com/hrydgard/ppsspp/issues/339#issuecomment-15327998) [potential game fix] (https://github.com/hrydgard/ppsspp/issues/1164#issuecomment-15939836)
 * Test [more of sceDisplay, etc.] (https://github.com/hrydgard/ppsspp/issues/1575#issuecomment-17145264)
+* Peace Walker Demo
