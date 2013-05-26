@@ -1,0 +1,138 @@
+Top platforms:
+| Platform   | Reports | Issues |
+| Android    |  135989 |   2851 |
+| Windows    |   94565 |   3227 |
+| iOS        |   25514 |    856 |
+| Windows 64 |    3863 |    184 |
+| Symbian    |    1049 |    188 |
+| <unknown>  |     503 |      7 |
+| Linux      |      35 |     20 |
+| Blackberry |      26 |      5 |
+| Mac        |       2 |      2 |
+
+
+Top GPUs:
+| GPU                                                                                                                         | Reports | Issues |
+| ARM - OpenGL ES 2.0 (ARM Mali-400 MP), OpenGL ES GLSL ES 1.00 (extensions: GL_EXT_debug_marker GL_OES_texture_npot GL_OE... |   22870 |    899 |
+| Imagination Technologies - OpenGL ES 2.0 IMGSGX543-73.16.1 (Imagination Technologies PowerVR SGX 543), OpenGL ES GLSL ES... |   12294 |    461 |
+| ARM - OpenGL ES 2.0 (ARM Mali-400 MP), OpenGL ES GLSL ES 1.00 (extensions: GL_OES_texture_npot GL_OES_compressed_ETC1_RG... |   10558 |    470 |
+| ARM - OpenGL ES 2.0 (ARM Mali-400 MP), OpenGL ES GLSL ES 1.00 (extensions: GL_EXT_debug_marker GL_OES_texture_npot GL_OE... |    9816 |    398 |
+| Qualcomm - OpenGL ES 2.0 2184622 (Qualcomm Adreno (TM) 220), OpenGL ES GLSL ES 1.00 (extensions: GL_AMD_compressed_ATC_t... |    8487 |    318 |
+| Qualcomm - OpenGL ES 2.0 1403843 (Qualcomm Adreno 205), OpenGL ES GLSL ES 1.00 (extensions: GL_AMD_compressed_3DC_textur... |    7713 |    348 |
+| Qualcomm - OpenGL ES 2.0 V@6.0 AU@04.01.02.44.038 (CL@3079473) (Qualcomm Adreno (TM) 320), OpenGL ES GLSL ES 1.00 (exten... |    7423 |     59 |
+| Imagination Technologies - OpenGL ES 2.0 IMGSGX535-73.16.1 (Imagination Technologies PowerVR SGX 535), OpenGL ES GLSL ES... |    6903 |    185 |
+| Qualcomm - OpenGL ES 2.0 V@6.0 AU@  (CL@2863047) (Qualcomm Adreno (TM) 225), OpenGL ES GLSL ES 1.00 (extensions: GL_EXT_... |    5702 |     21 |
+| ATI Technologies Inc. - 3.1.8794 BETA (ATI Technologies Inc. AMD M860G with ATI Mobility Radeon 4100 ), 1.30 (extensions... |    5643 |     16 |
+| NVIDIA Corporation - 3.1.0 (NVIDIA Corporation GeForce 9800 GT/PCIe/SSE2), 1.40 NVIDIA via Cg compiler (extensions: GL_A... |    5560 |    220 |
+| NVIDIA Corporation - 2.1.2 (NVIDIA Corporation GeForce 6150SE nForce 430/integrated/SSE2/3DNOW!), 1.20 NVIDIA via Cg com... |    4512 |     64 |
+| NVIDIA Corporation - 3.1.0 (NVIDIA Corporation GeForce GTX 690/PCIe/SSE2), 1.40 NVIDIA via Cg compiler (extensions: GL_A... |    4359 |    154 |
+| Qualcomm - OpenGL ES 2.0 1849878 (Qualcomm Adreno (TM) 200), OpenGL ES GLSL ES 1.00 (extensions: GL_AMD_compressed_ATC_t... |    3223 |    127 |
+| ARM - OpenGL ES 2.0 (ARM Mali-400 MP), OpenGL ES GLSL ES 1.00 (extensions: GL_OES_texture_npot GL_OES_compressed_ETC1_RG... |    2835 |    180 |
+| NVIDIA Corporation - 3.1.0 (NVIDIA Corporation GeForce GTX 275/PCIe/SSE2), 1.40 NVIDIA via Cg compiler (extensions: GL_A... |    2782 |    304 |
+| Qualcomm - OpenGL ES 2.0: AU_LINUX_ANDROID_ICS_STRAWBERRY.04.00.04.19.084 (CL2558087) (Qualcomm Adreno (TM) 203), OpenGL... |    2690 |     16 |
+| ATI Technologies Inc. - 3.1.11653 Compatibility Profile Context (ATI Technologies Inc. ATI Mobility Radeon HD 4300/4500 ... |    2673 |      7 |
+| Imagination Technologies - OpenGL ES 2.0 IMGSGX543-63.24 (Imagination Technologies PowerVR SGX 543), OpenGL ES GLSL ES 1... |    2151 |    191 |
+| NVIDIA Corporation - 2.1.2 (NVIDIA Corporation GeForce Go 6200/PCI/SSE2), 1.20 NVIDIA via Cg compiler (extensions: GL_AR... |    2054 |     17 |
+
+OpenGL editions:
+| Type      | Reports | Issues |
+| OpenGL ES |  162560 |   3117 |
+| OpenGL    |   98988 |   3284 |
+
+Top GPU vendors:
+| GPU Vendor                          | Reports | Issues |
+| NVIDIA Corporation                  |   61392 |   2502 |
+| Qualcomm                            |   58978 |   1470 |
+| ARM                                 |   53464 |   1784 |
+| Imagination Technologies            |   37820 |   1045 |
+| ATI Technologies Inc.               |   31187 |   1270 |
+| Intel                               |   12375 |    813 |
+| Broadcom                            |    2713 |    243 |
+| NVIDIA                              |    1267 |     88 |
+| PowerVR                             |    1067 |     30 |
+| <unknown>                           |     561 |     24 |
+| Hisilicon Technologies              |     486 |     31 |
+| Vivante Corporation                 |     100 |      4 |
+| Parallels and NVIDIA Corporation    |      84 |      5 |
+| Intel Open Source Technology Center |      20 |     15 |
+| Marvell Technology Group Ltd        |      19 |      4 |
+| Chain Studios (QeffectsGL 1.2)      |      13 |      3 |
+| Intel Inc.                          |       2 |      2 |
+
+
+Top CPU specs:
+| CPU                                                                                                                                | Reports | Issues |
+| 2 cores, SWP, Half, FastMult, VFP, EDSP, ThumbEE, NEON, VFPv3, TLS                                                                 |   25514 |    856 |
+| GenuineIntel, 8 cores (2 logical threads per physical core), SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, HTT, AVX, AES, 64-bit support |   19803 |    941 |
+| GenuineIntel, 8 cores (2 logical threads per physical core), SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, HTT, 64-bit support           |   17285 |    729 |
+| AuthenticAMD, 2 cores, SSE, SSE2, SSE3, 64-bit support                                                                             |   16476 |    453 |
+| SMDK4x12, 4 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, NEON, VFPv3, TLS                                                         |   12836 |    563 |
+| GenuineIntel, 2 cores, SSE, SSE2, SSE3, SSSE3, 64-bit support                                                                      |    9378 |    962 |
+| Sony Mobile fusion3, 4 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, NEON, VFPv3, TLS, VFPv4, IDIVa, IDIVt                         |    7677 |     75 |
+| SMDK4210, 2 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, NEON, VFPv3, TLS                                                         |    7460 |    467 |
+| SMDK4x12, 3 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, NEON, VFPv3, TLS                                                         |    6945 |    362 |
+| GenuineIntel, 8 cores (2 logical threads per physical core), SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, HTT, AVX, 64-bit support      |    6673 |    451 |
+| LGE MSM8960 D1L KR, 2 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, NEON, VFPv3, TLS, VFPv4, IDIVa, IDIVt                          |    5702 |     21 |
+| SMDK4x12, 2 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, NEON, VFPv3, TLS                                                         |    4589 |    220 |
+| AuthenticAMD, 4 cores, SSE, SSE2, SSE3, 64-bit support                                                                             |    4579 |    440 |
+| GenuineIntel, 4 cores, SSE, SSE2, SSE3, SSSE3, 64-bit support                                                                      |    4090 |    409 |
+| fuji, 2 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, NEON, VFPv3, TLS                                                             |    3635 |    165 |
+| zeus, 0 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, NEON, VFPv3                                                                  |    3633 |    205 |
+| SMDK4210, 1 core, SWP, Half, Thumb, FastMult, VFP, EDSP, NEON, VFPv3, TLS                                                          |    3594 |    331 |
+| LGE MSM7x25a E0EU, 0 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, ThumbEE, NEON, VFPv3                                            |    3489 |    113 |
+| mogami, 0 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, NEON, VFPv3                                                                |    3172 |    211 |
+| QCT MSM8625 SURF, 2 cores, SWP, Half, Thumb, FastMult, VFP, EDSP, ThumbEE, NEON, VFPv3, TLS, VFPv4, IDIVa, IDIVt                   |    3052 |     46 |
+
+Top CPU names (excluding unknown):
+| CPU                 | Reports | Issues |
+| GenuineIntel        |   69331 |   2690 |
+| AuthenticAMD        |   29133 |   1234 |
+| SMDK4x12            |   24469 |    857 |
+| SMDK4210            |   11055 |    626 |
+| Sony Mobile fusion3 |    7677 |     75 |
+| zeus                |    6646 |    332 |
+| LGE MSM8960 D1L KR  |    5702 |     21 |
+| fuji                |    5040 |    203 |
+| mogami              |    3942 |    254 |
+| LGE MSM7x25a E0EU   |    3489 |    113 |
+| QCT MSM8625 SURF    |    3052 |     46 |
+| riogrande           |    3008 |    107 |
+| shooter             |    2915 |     97 |
+| SAMSUNG GOLDEN      |    2826 |     75 |
+| SAMSUNG JANICE      |    1922 |    177 |
+| grouper             |    1824 |    111 |
+| MI 2                |    1751 |    104 |
+| MT6577              |    1718 |    121 |
+| SAMSUNG JF          |    1660 |     81 |
+| RK30board           |    1598 |     77 |
+
+Top ARM CPUs by features:
+| Thumb | NEON | VFPv3 | VFPv4 | IDIVa | IDIVt | Reports | Issues |
+|     1 |    1 |     1 |     0 |     0 |     0 |   98386 |   2520 |
+|     1 |    1 |     1 |     1 |     1 |     1 |   29896 |    596 |
+|     0 |    1 |     1 |     0 |     0 |     0 |   25514 |    856 |
+|     1 |    0 |     1 |     0 |     0 |     0 |    3917 |    336 |
+|     1 |    0 |     0 |     0 |     0 |     0 |    3663 |    244 |
+|     0 |    0 |     0 |     0 |     0 |     0 |    1552 |    193 |
+|     1 |    1 |     0 |     0 |     0 |     0 |     129 |      8 |
+|     0 |    1 |     1 |     1 |     1 |     1 |      26 |      5 |
+
+Top Intel CPUs by features:
+| SSE3 | SSSE3 | SSE4.1 | SSE4.2 | AVX | Reports | Issues |
+|    1 |     0 |      0 |      0 |   0 |   28295 |   1158 |
+|    1 |     1 |      1 |      1 |   1 |   27917 |   1382 |
+|    1 |     1 |      1 |      1 |   0 |   17738 |    773 |
+|    1 |     1 |      0 |      0 |   0 |   17602 |   1323 |
+|    1 |     1 |      1 |      0 |   0 |    4543 |    332 |
+|    0 |     0 |      0 |      0 |   0 |    2460 |     19 |
+
+Top # of CPU cores:
+| Cores     | Reports | Issues |
+| 2         |  114331 |   2860 |
+| 8         |   45783 |   1737 |
+| 4         |   45223 |   1936 |
+| <unknown> |   32102 |   1235 |
+| 1         |   13432 |    855 |
+| 3         |    8771 |    468 |
+| 6         |    2218 |    181 |
+| 16        |      99 |      3 |
