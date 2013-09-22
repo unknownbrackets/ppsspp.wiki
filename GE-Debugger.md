@@ -18,7 +18,7 @@ Nice-to-haves (there's a lot):
  * Break on signal / call / ret / etc.?
  * Break on block transfer?
  * Kill displaylist.
- * Skip / force jump in displaylist.
+ * Skip / force jump in displaylist (e.g. set pc.)
  * Modify list ops.
  * Modify cmd state?  Could just ExecuteOp()?
  * Conditional breaks (e.g. only when vtype matches morph mask)?  Could get really hairy.
