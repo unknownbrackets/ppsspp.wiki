@@ -28,3 +28,4 @@ User interface ideas:
  * Current framebuffer is important, probably needs "center stage".
  * Perhaps top-level tabs: "Drawing" (current list, state, framebuffer), "Framebuffers", "Textures", "Lists" (possibly?  to see other lists...), "Matrices".
  * Thinking top-level tabs on top, renderbuffer right below that, list panel on the left, state panel on the right (might have tabs itself.)
+ * Current texture may be important, could be shown next to the renderbuffer.
