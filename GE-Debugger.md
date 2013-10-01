@@ -1,12 +1,8 @@
 Nice-to-haves (there's a lot):
- * Current and pending display lists.
- * List ops and set breakpoints on them.
- * Current cmd / matrix / address states.
- * Break on draws / flushes.
- * Current framebuffer (for seeing draws as they happen.)
+ * Current cmd / matrix / address states (cmds mostly done.)
+ * Current depthbuffer / stencil from framebuffer.
  * Other framebuffers (when cached / collected?)
- * Current display buffer (to see when it flips.)
- * Texture decoding / preview (from list state.)
+ * ~~Current display buffer (to see when it flips)~~ - nah, doesn't seem useful.
  * Other textures (when cached / collected?)
  * Disable caches (vertex, texture.)
  * Visualize vertexes (red overlay, bounds, something?)
@@ -25,7 +21,5 @@ Nice-to-haves (there's a lot):
 
 User interface ideas:
  * Lots of state.  Maybe watch certain values (can also set breaks), and have an "all" tab?
- * Current framebuffer is important, probably needs "center stage".
  * Perhaps top-level tabs: "Drawing" (current list, state, framebuffer), "Framebuffers", "Textures", "Lists" (possibly?  to see other lists...), "Matrices".
  * Thinking top-level tabs on top, renderbuffer right below that, list panel on the left, state panel on the right (might have tabs itself.)
- * Current texture may be important, could be shown next to the renderbuffer.
