@@ -14,3 +14,4 @@
 * ~~Test [more of sceDisplay, etc.] (https://github.com/hrydgard/ppsspp/issues/1575#issuecomment-17145264)~~
 * https://github.com/hrydgard/ppsspp/issues/704#issuecomment-26294016
 * http://report.ppsspp.org/logs/kind/321
+* udis86 http://udis86.sourceforge.net/ / https://github.com/vmt/udis86
